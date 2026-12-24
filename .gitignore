@@ -1,0 +1,26 @@
+# Raw & large bioinformatics data (keep download instructions in data/README.md instead)
+data/raw/
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.vcf.gz
+*.h5ad
+*.rds
+
+# Python & Jupyter
+__pycache__/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
