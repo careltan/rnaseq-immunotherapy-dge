@@ -28,6 +28,7 @@ formulaic==1.2.2
 formulaic-contrasts==1.0.0
 fqdn==1.6.0
 google-crc32c==1.9.1
+gseapy==1.3.2
 h11==0.16.0
 h5py==3.16.0
 httpcore2==2.18.2
